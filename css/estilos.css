@@ -1,0 +1,1065 @@
+/* RESETEO BÁSICO DE MÁRGENES Y FUENTES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO Y BARRA DE NAVEGACIÓN */
+.encabezado {
+    background-color: #1a365d; /* Color azul oscuro de tu boceto */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-contenedor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-copo, .logo-bandera {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-texto {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navegacion a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.navegacion a:hover, .navegacion a.activo {
+    color: #e53e3e; /* Rojo de acento */
+    border-bottom: 2px solid #e53e3e;
+    padding-bottom: 4px;
+}
+
+/* SECCIÓN BANNER PRINCIPAL (HERO) */
+.banner-principal {
+    /* Fondo con imagen de Papá Noel y capa oscura para mejorar legibilidad */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("../imagenes/papanoelyreno.png");
+    background-size: cover;
+    background-position: center 20%;
+    min-height: 75vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 40px 7%;
+}
+
+.banner-contenido {
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 550px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.banner-contenido h1 {
+    color: #1a365d;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.banner-contenido p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.btn-aventura {
+    display: inline-block;
+    background-color: #c02b2b; /* Rojo del botón de tu boceto */
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-aventura:hover {
+    background-color: #9b1c1c;
+    transform: translateY(-2px);
+}
+
+/* SECCIÓN DE CATEGORÍAS (TARJETAS INFERIORES) */
+.categorias {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 5%;
+    margin-top: -30px;
+    position: relative;
+    z-index: 10;
+}
+
+.tarjeta-categoria {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-categoria:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-categoria img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.tarjeta-categoria h2 {
+    color: #1a365d;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.tarjeta-categoria p {
+    color: #718096;
+    font-size: 0.82rem;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #1a365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.85rem;
+}
+/* BARRA DE BÚSQUEDA EN EL ENCABEZADO */
+.buscador form {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 3px 10px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.buscador input {
+    border: none;
+    outline: none;
+    padding: 5px 8px;
+    font-size: 0.85rem;
+    border-radius: 20px;
+    width: 130px;
+    transition: width 0.3s ease;
+}
+
+.buscador input:focus {
+    width: 170px; /* Se amplía un poco cuando el usuario hace clic */
+}
+
+.buscador button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #1a365d;
+    padding: 2px;
+}
+/* ESTILOS ESPECÍFICOS PARA CULTURA SAMI */
+
+/* Redes sociales laterales fijas */
+.redes-laterales {
+    position: fixed;
+    left: 10px;
+    top: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 1000;
+}
+
+.redes-laterales a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.1rem;
+    transition: transform 0.2s;
+}
+
+.redes-laterales a:hover {
+    transform: scale(1.2);
+}
+
+/* Ajustes del encabezado */
+.logo-bandera-derecha {
+    height: 35px;
+    border-radius: 50%;
+}
+
+.subtitulo-rojo {
+    color: #c02b2b;
+    font-weight: bold;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* Banner de Cultura */
+.hero-cultura {
+    text-align: center;
+    padding: 40px 20px 20px;
+    background-color: #f7fafc;
+}
+
+.hero-cultura-contenido {
+    max-width: 750px;
+    margin: 0 auto 30px auto;
+}
+
+.hero-cultura-contenido h1 {
+    color: #1a365d;
+    font-size: 1.8rem;
+    margin: 10px 0;
+}
+
+.hero-cultura-contenido p {
+    color: #4a5568;
+    font-size: 0.9rem;
+}
+
+/* Barra de pestañas blanca superior */
+.barra-pestanas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    flex-wrap: wrap;
+}
+
+.pestana {
+    font-size: 0.82rem;
+    font-weight: bold;
+    color: #2d3748;
+    cursor: pointer;
+    padding: 5px 12px;
+}
+
+/* Grilla de 5 Tarjetas */
+.tarjetas-cultura-grid {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding: 30px 4%;
+    flex-wrap: wrap;
+}
+
+.tarjeta-cultura {
+    background: #ffffff;
+    border-radius: 15px;
+    width: 210px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    border: 1px solid #edf2f7;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contenedor-imagen-tarjeta {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.contenedor-imagen-tarjeta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-icono {
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    font-size: 1.1rem;
+    border: 1px solid #e2e8f0;
+}
+
+.tarjeta-cultura h3 {
+    color: #1a365d;
+    font-size: 0.9rem;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.tarjeta-cultura p {
+    color: #718096;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.enlace-vermas {
+    color: #c02b2b;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Banner Inferior (CTA) */
+.banner-inferior-cta {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    max-width: 1100px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.texto-cta-izq {
+    font-size: 0.8rem;
+    color: #1a365d;
+    max-width: 250px;
+}
+
+.texto-cta-centro {
+    font-size: 0.82rem;
+    color: #4a5568;
+    max-width: 300px;
+}
+
+.btn-explorar-cta {
+    background-color: #c02b2b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: bold;
+}
+
+/* --- Reset general de estilos --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f2f4f8;
+}
+
+/* --- NAVBAR / ENCABEZADO --- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1a3459;
+  color: white;
+  padding: 12px 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.snowflake {
+  font-size: 24px;
+  color: #71c3f7;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  font-size: 14px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #e53e3e;
+  padding-bottom: 3px;
+  color: #e53e3e;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  gap: 8px;
+  color: #555;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  font-size: 12px;
+  width: 140px;
+}
+
+.flag img {
+  width: 25px;
+  height: auto;
+  border-radius: 3px;
+}
+
+/* --- BANNER PRINCIPAL (PORTADA) --- */
+.hero-experiencias {
+  width: 100%;
+  height: 400px;
+  background: url('../imagenes/portada_experiencias_superior.png') no-repeat center center/cover;
+  position: relative;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.hero-text {
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.hero-text .subtitle {
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.hero-text h1 {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* --- SECCIÓN Y TARJETAS FLOTANTES --- */
+.cards-section {
+  position: relative;
+  margin-top: -120px; /* Eleva el contenedor para que flote sobre la portada */
+  padding: 0 25px 40px 25px;
+  z-index: 10;
+}
+
+.cards-container {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 25px 15px;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  overflow-x: auto; /* Permite desplazamiento horizontal en pantallas pequeñas */
+}
+
+.card {
+  flex: 1;
+  min-width: 150px;
+  max-width: 200px; /* Limita el ancho máximo para forzar que las 5 entren en fila */
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card-image {
+  width: 100%;
+  height: 160px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Icono circular central que se superpone a la imagen */
+.card-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -20px;
+  z-index: 2;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon i {
+  font-size: 16px;
+  color: #444;
+}
+
+/* Texto dentro de cada tarjeta */
+.card-content {
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  font-size: 12px;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.btn-more {
+  font-size: 11px;
+  color: #cc0000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-more:hover {
+  text-decoration: underline;
+}
+/* ================================= */
+/* DISEÑO RESPONSIVO */
+/* ================================= */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    .cards-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        overflow-x: hidden;
+    }
+
+    .card {
+        width: 45%;
+        max-width: 300px;
+    }
+
+}
+
+/* Celulares */
+@media screen and (max-width: 480px) {
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+        overflow-x: hidden;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+}
+/* ================================= */
+/* PÁGINA CONTACTO */
+/* ================================= */
+
+.contacto-page{
+
+    min-height:100vh;
+
+    background-image:
+    url("../imagenes/fondocontacto.png");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px 20px;
+}
+
+.contacto-card{
+
+    width:100%;
+    max-width:1100px;
+
+    display:flex;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.contacto-info{
+
+    width:35%;
+    padding:40px;
+
+    background:linear-gradient(
+    180deg,
+    #10264b,
+    #1a365d);
+
+    color:white;
+}
+
+.contacto-info h2{
+
+    font-size:2rem;
+    margin-bottom:25px;
+}
+
+.contacto-info p{
+
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.dato{
+
+    margin-bottom:20px;
+    font-size:1.1rem;
+}
+
+.contacto-formulario{
+
+    width:65%;
+    background:white;
+
+    padding:40px;
+}
+
+.contacto-formulario h2{
+
+    color:#1a365d;
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+}
+
+.contacto-formulario p{
+
+    margin-bottom:20px;
+}
+
+.fila{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:15px;
+}
+
+.fila input{
+
+    flex:1;
+}
+
+.contacto-formulario input,
+.contacto-formulario select,
+.contacto-formulario textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #cccccc;
+
+    border-radius:8px;
+
+    margin-bottom:15px;
+}
+
+.contacto-formulario button{
+
+    width:100%;
+
+    background:#3672d6;
+
+    color:white;
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+.contacto-formulario button:hover{
+
+    background:#2358ad;
+}
+
+#mensaje-enviado{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    color:green;
+
+    font-weight:bold;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+    .contacto-card{
+
+        flex-direction:column;
+    }
+
+    .contacto-info,
+    .contacto-formulario{
+
+        width:100%;
+    }
+
+    .fila{
+
+        flex-direction:column;
+    }
+}
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+.idioma img{
+    width:50px;
+    height:50px;
+    object-fit:contain;
+}
+.logo-texto h1{
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.1;
+    color: white;
+}
+#mensajeBienvenida{
+
+    text-align:center;
+
+    background-color:#e6f2ff;
+
+    color:#1a365d;
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+    padding:15px;
+
+    margin:20px auto;
+
+    border-radius:10px;
+
+    max-width:900px;
+}
+.card{
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+.card{
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.08);
+}
+/* ================================= */
+/* SLIDER */
+/* ================================= */
+
+.slider-container{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:40px auto;
+
+    text-align:center;
+}
+
+.slider-container img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+
+    transition:0.5s ease;
+}
+
+/* Responsive */
+
+@media screen and (max-width:768px){
+
+    .slider-container img{
+
+        height:280px;
+    }
+
+}
+
+/* ================================= */
+/* MENU DESPLEGABLE */
+/* ================================= */
+
+.menu-cultura,
+.menu-experiencias{
+    position: relative;
+}
+
+.submenu,
+.submenu-experiencias{
+
+    display: none;
+
+    position: absolute;
+
+    top: 100%;
+
+    left: 0;
+
+    width: 220px;
+
+    background: #ffffff;
+
+    padding: 0;
+
+    margin: 0;
+
+    border-radius: 8px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.20);
+
+    z-index: 9999;
+
+    /* IMPORTANTE */
+    flex-direction: column;
+
+    gap: 0 !important;
+}
+.submenu,
+.submenu-experiencias{
+
+    list-style: none;
+}
+.submenu li,
+.submenu-experiencias li{
+
+    display: block !important;
+
+    width: 100%;
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+.submenu a,
+.submenu-experiencias a{
+
+    display: block;
+
+    width: 100%;
+
+    padding: 12px 15px;
+
+    color: #1a365d;
+
+    text-decoration: none;
+
+    background: white;
+
+    text-align: left;
+}
+
+.submenu a:hover,
+.submenu-experiencias a:hover{
+
+    background-color: #f2f2f2;
+}
+
+/* Mostrar solo al pasar el mouse */
+
+.menu-cultura .submenu{
+    display: none;
+}
+
+.menu-experiencias .submenu-experiencias{
+    display: none;
+}
+
+.menu-cultura:hover .submenu{
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-experiencias:hover .submenu-experiencias{
+    display: flex;
+    flex-direction: column;
+}
+.submenu li,
+.submenu-experiencias li{
+
+    width: 100% !important;
+
+    display: block !important;
+
+    float: none !important;
+}
+
+/* ===================== */
+/* SELECTOR DE IDIOMA */
+/* ===================== */
+
+.idioma-contenedor{
+
+    width: fit-content;
+
+    margin: 20px auto;
+
+    padding: 12px 20px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.10);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.idioma-contenedor label{
+
+    color: #1a365d;
+
+    font-weight: 600;
+
+    font-size: 1rem;
+}
+
+.idioma-contenedor select{
+
+    border: 2px solid #1a365d;
+
+    border-radius: 8px;
+
+    padding: 6px 12px;
+
+    background: white;
+
+    color: #1a365d;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+

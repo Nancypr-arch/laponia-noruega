@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Laponia Noruega</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="../imagenes/copodenieve.png" alt="Logo Laponia Noruega">
+            <div class="logo-texto">
+                <h1>LAPONIA</h1>
+                <h1>NORUEGA</h1>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">INICIO</a>
+            <a href="cultura.html">CULTURA SAMI</a>
+            <a href="experiencias.html">EXPERIENCIAS</a>
+            <a href="contacto.html" class="active">CONTACTO</a>
+        </nav>
+
+        <div class="search-bar">
+            <span>☰</span>
+            <input type="text" placeholder="Buscar en Laponia">
+            <span>🔍</span>
+        </div>
+
+        <div class="idioma">
+            <img src="../imagenes/logonoruega.png" alt="Bandera de Noruega">
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="contacto-page">
+
+        <div class="contacto-card">
+
+            <div class="contacto-info">
+
+                <h2>Información de contacto</h2>
+
+                <p>
+                    Nuestro equipo local está disponible para ayudarte a planificar
+                    una experiencia inolvidable en Laponia Noruega.
+                </p>
+
+                <div class="dato">
+                    📍 <strong>Ubicación:</strong><br>
+                    Laponia, Noruega
+                </div>
+
+                <div class="dato">
+                    ✉ <strong>Correo:</strong><br>
+                    info@laponianoruega.com
+                </div>
+
+                <div class="dato">
+                    ☎ <strong>Teléfono:</strong><br>
+                    +47 77 60 00 00
+                </div>
+
+                <div class="dato">
+                    🕒 <strong>Horario:</strong><br>
+                    Lunes a Viernes<br>
+                    9:00 AM - 6:00 PM
+                </div>
+
+            </div>
+
+            <div class="contacto-formulario">
+
+                <h2>Planea tu aventura en el Ártico</h2>
+
+                <p>
+                    ¿Tienes dudas sobre auroras boreales, actividades o alojamiento?
+                    Escríbenos.
+                </p>
+
+                <form id="formulario-contacto">
+
+                    <div class="fila">
+
+                        <input
+                            type="text"
+                            placeholder="Nombre completo"
+                            required>
+
+                        <input
+                            type="email"
+                            placeholder="Correo electrónico"
+                            required>
+
+                    </div>
+
+                    <select required>
+                        <option value="">Motivo de consulta</option>
+                        <option>Auroras Boreales</option>
+                        <option>Cultura Sami</option>
+                        <option>Alojamiento</option>
+                        <option>Actividades de Invierno</option>
+                    </select>
+
+                    <textarea
+                        rows="6"
+                        placeholder="Cuéntanos cómo podemos ayudarte..."
+                        required></textarea>
+
+                    <button type="submit">
+                        Enviar mensaje
+                    </button>
+
+                    <p id="mensaje-enviado"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Laponia Noruega - Todos los derechos reservados.Proyecto Web UNAD.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
